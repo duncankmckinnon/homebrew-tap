@@ -3,8 +3,8 @@ class Thirdeye < Formula
 
   desc "Trace any agentic CLI to a unified local store, queryable from the CLI"
   homepage "https://github.com/duncankmckinnon/thirdeye"
-  url "https://files.pythonhosted.org/packages/source/t/thrdi/thrdi-0.4.0.tar.gz"
-  sha256 "7bd1aae31a138b6d93e8b342016e64076e3c420fafd4a80b62906fa41c84fb92"
+  url "https://files.pythonhosted.org/packages/source/t/thrdi/thrdi-0.4.1.tar.gz"
+  sha256 "cae7fdccc0084894bc678d9f24159169da0e743dc02a8684d87e77238ccc29b1"
   license "MIT"
 
   depends_on "libyaml"
